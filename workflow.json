@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query / Schedule Trigger",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Stock Analysis Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "market_data_agent",
+      "type": "Agent",
+      "label": "Market Data Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "news_sentiment_agent",
+      "type": "Agent",
+      "label": "News & Sentiment Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "recommendations_agent",
+      "type": "Agent",
+      "label": "Recommendations Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "email_agent",
+      "type": "Agent",
+      "label": "Email Delivery Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "scheduler_node",
+      "type": "Agent",
+      "label": "Scheduled: Daily at 7:00 AM ET",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "scheduler_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "market_data_agent" },
+    { "source": "manager_agent", "target": "news_sentiment_agent" },
+    { "source": "manager_agent", "target": "recommendations_agent" },
+    { "source": "manager_agent", "target": "email_agent" },
+    { "source": "email_agent", "target": "output_node" }
+  ]
+}

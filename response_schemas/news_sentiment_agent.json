@@ -1,0 +1,36 @@
+{
+  "agent_name": "News & Sentiment Agent",
+  "agent_id": "69986d2bafc03b530a02759a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "stocks": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "sentiment": "string",
+        "key_news": [
+          {
+            "headline": "string",
+            "summary": "string",
+            "source": "string",
+            "impact": "string"
+          }
+        ],
+        "analyst_ratings": [
+          {
+            "firm": "string",
+            "rating": "string",
+            "price_target": "string",
+            "action": "string"
+          }
+        ],
+        "upcoming_events": "string",
+        "earnings_info": "string"
+      }
+    ],
+    "market_sentiment": "string",
+    "sector_trends": "string"
+  }
+}

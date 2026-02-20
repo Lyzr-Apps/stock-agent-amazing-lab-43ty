@@ -1,0 +1,30 @@
+{
+  "agent_name": "Market Data Agent",
+  "agent_id": "69986d2a0c34a42cc6b18602",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "stocks": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "current_price": "string",
+        "price_change_daily": "string",
+        "price_change_weekly": "string",
+        "price_change_monthly": "string",
+        "volume": "string",
+        "market_cap": "string",
+        "sma_50": "string",
+        "sma_200": "string",
+        "rsi_14": "string",
+        "macd": "string",
+        "bollinger_upper": "string",
+        "bollinger_lower": "string",
+        "unusual_activity": "string"
+      }
+    ],
+    "market_summary": "string",
+    "data_timestamp": "string"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Stock Analysis Coordinator",
+  "agent_id": "69986d54ce3cbf4cb938699f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "report_title": "string",
+    "report_date": "string",
+    "executive_summary": "string",
+    "market_overview": {
+      "sp500_performance": "string",
+      "nasdaq_performance": "string",
+      "dow_performance": "string",
+      "overall_sentiment": "string",
+      "key_themes": "string"
+    },
+    "stock_analyses": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "current_price": "string",
+        "price_change": "string",
+        "volume": "string",
+        "technical_summary": "string",
+        "news_summary": "string",
+        "sentiment": "string",
+        "recommendation": "string",
+        "confidence": "string",
+        "risk_level": "string",
+        "key_levels": "string",
+        "rationale": "string"
+      }
+    ],
+    "market_context": "string",
+    "disclaimer": "string"
+  }
+}

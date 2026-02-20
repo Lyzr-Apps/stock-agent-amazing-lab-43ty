@@ -1,0 +1,54 @@
+{
+  "agents": {
+    "market_data_agent": {
+      "id": "69986d2a0c34a42cc6b18602",
+      "name": "Market Data Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "news_sentiment_agent": {
+      "id": "69986d2bafc03b530a02759a",
+      "name": "News & Sentiment Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "recommendations_agent": {
+      "id": "69986d3d0c34a42cc6b18605",
+      "name": "Recommendations Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "stock_analysis_coordinator": {
+      "id": "69986d54ce3cbf4cb938699f",
+      "name": "Stock Analysis Coordinator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "69986d2a0c34a42cc6b18602",
+        "69986d2bafc03b530a02759a",
+        "69986d3d0c34a42cc6b18605"
+      ]
+    },
+    "email_delivery_agent": {
+      "id": "69986d7a92ed7d63ef102c0a",
+      "name": "Email Delivery Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    }
+  },
+  "schedule": {
+    "id": "69986d6a399dfadeac37cdb8",
+    "agent_id": "69986d54ce3cbf4cb938699f",
+    "cron_expression": "0 7 * * *",
+    "timezone": "America/New_York",
+    "message": "Run the full stock analysis pipeline for the default watchlist: AAPL, MSFT, GOOGL, AMZN, NVDA, META, TSLA, JPM, V, JNJ. Analyze current market data, news, and generate recommendations.",
+    "is_active": true,
+    "next_run_time": "2026-02-21T07:00:00-05:00"
+  }
+}

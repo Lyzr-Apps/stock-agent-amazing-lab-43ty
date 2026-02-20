@@ -1,0 +1,27 @@
+{
+  "agent_name": "Recommendations Agent",
+  "agent_id": "69986d3d0c34a42cc6b18605",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "stocks": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "recommendation": "string",
+        "confidence": "string",
+        "risk_level": "string",
+        "short_term_outlook": "string",
+        "medium_term_outlook": "string",
+        "support_level": "string",
+        "resistance_level": "string",
+        "key_risks": "string",
+        "catalysts": "string",
+        "rationale": "string"
+      }
+    ],
+    "market_context": "string",
+    "disclaimer": "string"
+  }
+}
